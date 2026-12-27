@@ -1,0 +1,2 @@
+# clor
+clor pallet 
